@@ -1,0 +1,19 @@
+{
+  "name": "tutorial-narrado",
+  "owner": {
+    "name": "Jovanney"
+  },
+  "metadata": {
+    "description": "Tutoriais em vídeo narrados e editados de qualquer sistema web, gravados pelo Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "tutorial-narrado",
+      "source": "./plugins/tutorial-narrado",
+      "description": "Grava tutoriais de sistemas web executando o fluxo de verdade, com narração (grátis com Kokoro ou ElevenLabs), cursor, círculo e zoom no que está sendo explicado.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["tutorial", "video", "narracao", "playwright", "elevenlabs", "kokoro", "treinamento"]
+    }
+  ]
+}

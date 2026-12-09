@@ -1,0 +1,10 @@
+{
+  "name": "tutorial-narrado",
+  "version": "1.0.0",
+  "description": "Grava tutoriais de sistemas web executando o fluxo de verdade, com narração (grátis com Kokoro ou ElevenLabs), cursor, círculo e zoom no que está sendo explicado.",
+  "author": {
+    "name": "Jovanney"
+  },
+  "license": "MIT",
+  "keywords": ["tutorial", "video", "narracao", "playwright", "elevenlabs", "kokoro"]
+}

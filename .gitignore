@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+modelos-voz/
+*.mp4
+*.mp3
+frames/
+auth.json
