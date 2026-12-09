@@ -15,7 +15,7 @@ Você pede "grava um tutorial de como cadastrar um cliente" e o Claude:
 No Claude Code:
 
 ```
-/plugin marketplace add Jovanney/tutorial-narrado
+/plugin marketplace add JovaSIlva/tutorial-narrado
 /plugin install tutorial-narrado@tutorial-narrado
 ```
 
